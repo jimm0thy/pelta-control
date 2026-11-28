@@ -41,3 +41,4 @@ Before merging, a person should check on a real headset: wake from sleep, switch
 
 - `main` is protected (no force-push or deletion). Work on a branch and open a pull request.
 - Commit messages: a short summary line, then what changed and why.
+- Versions follow `MAJOR.MINOR.PATCH`: fixes bump PATCH, new features bump MINOR. The version lives only in `VERSION` in `bin/pelta-ctl` (the tray reads it from there). Add user-facing changes to `CHANGELOG.md` under **Unreleased**; the maintainer sets the version and tags the release.

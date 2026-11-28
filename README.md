@@ -37,6 +37,8 @@ The installer:
 
 Run `./install.sh` again after pulling updates. To remove everything, run `./install.sh --uninstall`.
 
+**Versions:** `pelta-ctl --version` shows the installed version, and the settings window shows it at the bottom. New versions are listed on the [Releases](https://github.com/jimm0thy/pelta-control/releases) page with what changed (also in [CHANGELOG.md](CHANGELOG.md)). To be notified, use **Watch → Custom → Releases** on GitHub. To update: `git pull && ./install.sh`.
+
 ## Usage
 
 ### Tray icon and settings window

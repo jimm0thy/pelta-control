@@ -183,6 +183,11 @@ class Window(QWidget):
         self.msg.setWordWrap(True)
         root.addWidget(self.msg)
 
+        version = QLabel(f"pelta-control {ctl.VERSION}")
+        version.setAlignment(Qt.AlignmentFlag.AlignRight)
+        version.setEnabled(False)           # drawn dimmed, like a footnote
+        root.addWidget(version)
+
         self.loading = False
         self.info = None           # everything last read from the headset
         self.power = None          # (sleep, alert, voice) as the headset has it

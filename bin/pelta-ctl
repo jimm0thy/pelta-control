@@ -10,6 +10,8 @@ ASUS Gear Link and what Armoury Crate sends.
 """
 import argparse, json, os, select, sys, time
 
+VERSION = "1.0.0"     # project version; see CHANGELOG.md
+
 # Connections in order of preference (the cable wins if both are present).
 DEVICES = [("/dev/pelta-hid-usb", "USB"), ("/dev/pelta-hid-dongle", "2.4GHz")]
 DONGLE = "/dev/pelta-hid-dongle"   # 2.4 GHz quality is a dongle setting
@@ -315,6 +317,7 @@ def describe_lighting(light):
 
 def main():
     p = argparse.ArgumentParser(prog="pelta-ctl")
+    p.add_argument("--version", action="version", version=f"pelta-control {VERSION}")
     sub = p.add_subparsers(dest="cmd", required=True)
 
     r = sub.add_parser("rgb", help="set lighting")
